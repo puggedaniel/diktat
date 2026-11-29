@@ -1,0 +1,116 @@
+DIKTAT – Sprache zu Text, direkt auf deinem Rechner
+====================================================
+
+Taste halten, sprechen, loslassen – der Text steht dort, wo dein Cursor ist.
+In jedem Programm: Word, Browser, Mail, Chat.
+Die Erkennung läuft mit Whisper komplett auf deinem Rechner. Was du sagst,
+verlässt den Rechner nicht.
+
+
+STARTEN
+-------
+1. Den Ordner „Diktat“ aus dem ZIP an einen festen Ort entpacken,
+   z. B. nach Dokumente. (Nicht direkt aus dem ZIP heraus starten.)
+2. Diktat.exe doppelklicken.
+
+   Windows warnt eventuell: „Der Computer wurde durch Windows geschützt“.
+   Das liegt daran, dass das Programm nicht kostenpflichtig signiert ist.
+   → „Weitere Informationen“ → „Trotzdem ausführen“.
+
+   Manche Virenscanner schlagen an, weil Diktat auf eine Tastenkombination
+   lauscht (das tun auch Spionage-Programme). Diktat merkt sich keine
+   Tastendrücke und sendet nichts ins Internet.
+
+3. Beim ersten Start lädt Diktat einmalig ein Sprachmodell (ca. 480 MB).
+   Danach geht alles ohne Internet.
+
+
+DIKTIEREN
+---------
+Strg + Ä gedrückt halten, sprechen, loslassen.
+Hoher Ton = Aufnahme läuft, tiefer Ton = fertig.
+
+Satzzeichen setzt Diktat selbst. Dazu zwei Befehle:
+  „neue Zeile“    → Zeilenumbruch
+  „neuer Absatz“  → Leerzeile
+
+Strg + Ü nimmt das letzte Diktat wieder heraus (solange du danach
+nichts getippt hast).
+
+Strg + Ö diktiert und überarbeitet den Text vor dem Einfügen: Füllwörter
+und doppelte Wörter fallen weg, Grammatik und Satzzeichen werden glatt.
+Das braucht eine lokale KI (Ollama, kostenlos, https://ollama.com) mit
+einem Sprachmodell, z. B. „ollama pull qwen3:8b“. Ohne Ollama fügt
+Strg + Ö den ungeglätteten Text ein. Verneinungen, Zahlen und Wörter wie
+„vielleicht“ oder „ich glaube“ prüft Diktat nach: Würde die KI sie
+streichen, kommt lieber der Rohtext.
+
+Das Fenster darf minimiert sein. Schließen beendet das Diktat.
+
+MIDI-Pads: Statt Strg + Ä geht auch ein Pad oder eine Taste einer
+MIDI-Tastatur (USB oder MIDI-Buchse). Reiter „MIDI“: Gerät wählen, auf
+das Feld einer Aktion klicken, Pad drücken. Pad halten = sprechen,
+loslassen = Text einfügen. Je ein Pad für diktieren, diktieren und
+überarbeiten, letztes Diktat zurück.
+
+
+AUFNAHMEN ALS TEXT UND UNTERTITEL
+---------------------------------
+Reiter „Audiodatei“: eine Ton- oder Videodatei (MP3, M4A, WAV, WebM,
+MP4, MKV, MOV …) ins Fenster ziehen oder „Datei wählen …“. Der Text
+erscheint nach und nach, längere Pausen werden zu Absätzen. Danach:
+- Kopieren oder „Als Text speichern“
+- „Untertitel speichern“: SRT (YouTube, Schnittprogramme) oder VTT (Web),
+  mit Zeitmarken aus der Erkennung
+- „Überarbeiten“: der Text im Feld mit der lokalen KI, Absatz für Absatz
+Geht auch: Datei direkt auf Diktat.exe ziehen.
+
+Viele Aufnahmen auf einmal: Reiter „Alle Dateien“, „Ordner …“ wählen.
+Mehrere markieren (Strg/Umschalt + Klick, alle mit Strg+A), dann
+„Texte speichern“ oder „Untertitel speichern“. „In Obsidian auswerten“
+legt je Aufnahme eine Notiz mit Titel, Zusammenfassung, Themen und
+Aufgaben an (braucht die lokale KI, siehe oben) – beim ersten Mal fragt
+Diktat, in welchen Ordner die Notizen sollen.
+
+
+EINSTELLUNGEN (im Fenster)
+--------------------------
+- Haltetaste und die drei Tasten (diktieren, überarbeiten, zurück),
+  Mikrofon, Sprache, Modell, lokale KI, Töne
+- Reiter „Begriffe“: Namen und Fachwörter, eins pro Zeile –
+  dann schreibt Diktat sie richtig. Darunter „Ersetzungen“ für das, was
+  trotzdem falsch kommt:  falsch => richtig
+- Reiter „Verlauf“: die letzten Diktate, Doppelklick kopiert.
+
+
+SCHNELLER MIT NVIDIA-GRAFIKKARTE
+--------------------------------
+Ohne Grafikkarte rechnet der Prozessor (ein bis zwei Sekunden pro Satz).
+Mit einer NVIDIA-Karte steht unter Einstellungen → Grafikkarte der Knopf
+„Aktivieren“. Er lädt einmalig die NVIDIA-Bibliotheken (ca. 1,2 GB) und
+danach das genauere Sprachmodell (ca. 1,6 GB). Dann schreibt Diktat meist
+in unter einer Sekunde.
+(Aktueller NVIDIA-Treiber nötig.)
+
+
+AUTOSTART
+---------
+Win + R → shell:startup → Enter. In den Ordner eine Verknüpfung zu
+Diktat.exe legen.
+
+
+ENTFERNEN
+---------
+Den Ordner „Diktat“ löschen und den Datenordner
+%APPDATA%\Diktat (Einstellungen, Begriffe, Modelle) löschen.
+
+
+GUT ZU WISSEN
+-------------
+- Programme, die als Administrator laufen, nehmen den Text nicht an.
+  Dann Diktat ebenfalls als Administrator starten.
+- Der Text wird über die Zwischenablage eingefügt; was vorher darin war,
+  stellt Diktat danach wieder her.
+- Lizenzen der verwendeten Bausteine: Ordner „Lizenzen“.
+
+Von pugge.eu · Version 1.1

@@ -1,0 +1,12 @@
+faster-whisper>=1.2
+sounddevice>=0.5
+keyboard>=0.13
+pyperclip>=1.9
+numpy>=2.0
+tkinterdnd2>=0.4
+# Optional, nur mit NVIDIA-Grafikkarte (Diktat findet die DLLs selbst):
+# nvidia-cublas-cu12==12.9.2.10
+# nvidia-cudnn-cu12==9.28.1.4
+# Zum Bauen der .exe:
+# pyinstaller>=6.20
+# pip-licenses>=5.5

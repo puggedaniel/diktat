@@ -1,0 +1,23 @@
+# Persönliche Daten und Stände – nie ins Repo
+einstellungen.json
+begriffe.txt
+ersetzungen.txt
+aufnahmen-stand.json
+*.log
+sicherung/
+LIESMICH.md
+
+# Private Erweiterungen (eigene Schlüssel, eigene Dienste)
+putrack.py
+tests/test_putrack.py
+
+# Gebautes und Werkzeuge
+download/
+bau/venv/
+bau/build/
+bau/dist/
+bau/Diktat.spec
+bau/symbol_vorschau.png
+__pycache__/
+*.pyc
+*.neu
